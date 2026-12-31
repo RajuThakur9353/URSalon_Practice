@@ -1,0 +1,140 @@
+{
+  "salons": [
+    {
+      "id": "1",
+      "name": "Glow Studio",
+      "area": "Indiranagar",
+      "rating": 4,
+      "services": [
+        "Haircut",
+        "Hair Spa",
+        "Facial"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Urban Cuts",
+      "area": "Koramangala",
+      "rating": 4.2,
+      "services": [
+        "Haircut",
+        "Beard Trim",
+        "Colouring"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "The Mane Room",
+      "area": "Jayanagar",
+      "rating": 4.4,
+      "services": [
+        "Manicure",
+        "Pedicure",
+        "Bridal Makeup"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Blush & Co",
+      "area": "Whitefield",
+      "rating": 4.6,
+      "services": [
+        "Haircut",
+        "Hair Spa",
+        "Facial"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Scissor House",
+      "area": "HSR Layout",
+      "rating": 4.8,
+      "services": [
+        "Haircut",
+        "Beard Trim",
+        "Colouring"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Velvet Touch",
+      "area": "Malleshwaram",
+      "rating": 4,
+      "services": [
+        "Manicure",
+        "Pedicure",
+        "Bridal Makeup"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Style Lounge",
+      "area": "Indiranagar",
+      "rating": 4.2,
+      "services": [
+        "Haircut",
+        "Hair Spa",
+        "Facial"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Mirror Mirror",
+      "area": "Koramangala",
+      "rating": 4.4,
+      "services": [
+        "Haircut",
+        "Beard Trim",
+        "Colouring"
+      ]
+    },
+    {
+      "id": "9",
+      "name": "The Barber Yard",
+      "area": "Jayanagar",
+      "rating": 4.6,
+      "services": [
+        "Manicure",
+        "Pedicure",
+        "Bridal Makeup"
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Lotus Spa Salon",
+      "area": "Whitefield",
+      "rating": 4.8,
+      "services": [
+        "Haircut",
+        "Hair Spa",
+        "Facial"
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Shear Bliss",
+      "area": "HSR Layout",
+      "rating": 4,
+      "services": [
+        "Haircut",
+        "Beard Trim",
+        "Colouring"
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Crown & Comb",
+      "area": "Malleshwaram",
+      "rating": 4.2,
+      "services": [
+        "Manicure",
+        "Pedicure",
+        "Bridal Makeup"
+      ]
+    }
+  ],
+  "bookings": [
+    
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
